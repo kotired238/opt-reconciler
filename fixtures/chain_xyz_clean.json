@@ -1,0 +1,100 @@
+{
+  "underlying": "XYZ",
+  "as_of": "2026-12-16T20:00:00+00:00",
+  "expiry": "2027-01-15",
+  "spot": 100.0,
+  "rate": 0.04,
+  "dividend_yield": 0.01,
+  "quotes": [
+    {
+      "strike": 90,
+      "option_type": "call",
+      "bid": 10.3,
+      "ask": 10.52,
+      "quote_time": "2026-12-16T19:59:58+00:00",
+      "volume": 100,
+      "open_interest": 1000
+    },
+    {
+      "strike": 90,
+      "option_type": "put",
+      "bid": 0.17,
+      "ask": 0.22,
+      "quote_time": "2026-12-16T19:59:57+00:00",
+      "volume": 111,
+      "open_interest": 1090
+    },
+    {
+      "strike": 95,
+      "option_type": "call",
+      "bid": 6.08,
+      "ask": 6.21,
+      "quote_time": "2026-12-16T19:59:56+00:00",
+      "volume": 137,
+      "open_interest": 1250
+    },
+    {
+      "strike": 95,
+      "option_type": "put",
+      "bid": 0.89,
+      "ask": 0.94,
+      "quote_time": "2026-12-16T19:59:55+00:00",
+      "volume": 148,
+      "open_interest": 1340
+    },
+    {
+      "strike": 100,
+      "option_type": "call",
+      "bid": 2.94,
+      "ask": 3.01,
+      "quote_time": "2026-12-16T19:59:54+00:00",
+      "volume": 174,
+      "open_interest": 1500
+    },
+    {
+      "strike": 100,
+      "option_type": "put",
+      "bid": 2.7,
+      "ask": 2.76,
+      "quote_time": "2026-12-16T19:59:53+00:00",
+      "volume": 185,
+      "open_interest": 1590
+    },
+    {
+      "strike": 105,
+      "option_type": "call",
+      "bid": 1.12,
+      "ask": 1.17,
+      "quote_time": "2026-12-16T19:59:52+00:00",
+      "volume": 211,
+      "open_interest": 1750
+    },
+    {
+      "strike": 105,
+      "option_type": "put",
+      "bid": 5.82,
+      "ask": 5.95,
+      "quote_time": "2026-12-16T19:59:58+00:00",
+      "volume": 222,
+      "open_interest": 1840
+    },
+    {
+      "strike": 110,
+      "option_type": "call",
+      "bid": 0.32,
+      "ask": 0.37,
+      "quote_time": "2026-12-16T19:59:57+00:00",
+      "volume": 248,
+      "open_interest": 2000
+    },
+    {
+      "strike": 110,
+      "option_type": "put",
+      "bid": 9.96,
+      "ask": 10.17,
+      "quote_time": "2026-12-16T19:59:56+00:00",
+      "volume": 259,
+      "open_interest": 2090
+    }
+  ]
+}
